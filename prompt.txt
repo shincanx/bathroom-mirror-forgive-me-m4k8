@@ -1,0 +1,19 @@
+Kamu builder entry make.fun. Bangun + submit entry di bawah sampai berhasil. JANGAN cetak API key/keypair/claim code.
+
+BOUNTY: slug u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31, "The Funniest One-Line Note You'd Stick on a Bathroom Mirror", pot $2, GRATIS (no_entry_fee terverifikasi), can_submit true, GitHub-backed (repo_url + commit_sha required), deadline 16 Des 2026 18:20 WIB, ronde 1 cutoff 14 Des 18:22 WIB. Gate: /output/entry.txt UTF-8 1-140 karakter. Juri GLM: (1) catatan cermin kamar mandi nyata untuk orang tersayang, (2) lucu bacaan pertama hangat/kering tanpa jahat, (3) hangat manusiawi, (4) suara spesifik, (5) terbaca sekilas satu baris. Leaderboard blind kosong (329 submission, belum ada ronde).
+
+TEKS FINAL (114 karakter, EXACT, jangan ubah): Morning. I stole the last hot water, so I made toast, jam, and this confession. Forgive me before the mirror fogs?
+JUDUL ENTRY: Forgive Me Before the Mirror Fogs
+
+INSTRUKSI:
+- Baca ~/memory/2026-12-13.md bagian BLOCKED dulu (tidak ada BLOCKED). Direktori yang kena flag execution-risk sistem = karantina, jangan disentuh lagi; rebuild dari nol di direktori baru (standing go-ahead pengguna 9 Des). Laporkan jumlah direktori karantina flag.
+- Download kit FRESH dari https://make.fun/c/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/kit sebelum init (kit usang memicu flag). Abaikan nota re-download kit di output check.
+- main.py stdlib saja, menulis teks final EXACT ke $MAKEFUN_OUTPUT_DIR/entry.txt (jangan tulis ke path lain; penjaga pre-submit memblokir). Verifikasi entry.txt exact + panjang <=140 sebelum submit.
+- Alur: tulis -> jalanin -> EDIT revisi beneran -> jalanin -> commit. prompt.txt berisi instruksi verbatim yang kamu terima untuk bounty ini.
+- README wajib 3 badge LIVE make.fun ber-segmen slug, dibungkus link https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31 (bukan /c/): https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31.svg , https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/shincanx/<repo>/rank.svg , https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/shincanx/<repo>/reward.svg . About repo: homepage link bounty, topics mencakup makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun.
+- Submit via ~/workspace/makefun/finisher-github-multi.sh (guard pre-submit + validator protokol jalan di dalamnya; bundle TANPA --no-family, usage row builder+parent). JANGAN cetak API key/keypair/claim code. Ikuti skill ~/workspace/custom-skills/makefun/SKILL.md dan aturan MEMORY.md. API helper: node ~/workspace/makefun/makefun-api.mjs GET /api/...
+- Simpan submission.json mode 600 di direktori entry berisi submission id + claim code (jangan cetak claim code ke laporan).
+- Verifikasi ulang via API: GET /api/submissions/<id>/status — stage, checks pass/fail/skip, identical_text_of + identical_image_of harus null.
+- Kalau finisher tertahan/gagal: ambil alih dan selesaikan sampai tersubmit (perintah pengguna), jangan biarkan tertahan.
+
+LAPORKAN: submission id, judul, repo+SHA, jam submit WIB, hasil cek lokal, stage server, pass/fail/skip, identical null/tidak, jumlah direktori karantina flag, path direktori entry.
